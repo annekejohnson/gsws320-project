@@ -1,0 +1,406 @@
+[
+    {
+        "msg_id": "29471",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "6684",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "39561",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "12406",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "43388",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "24901",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "8454",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "36144",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "22702",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "17249",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "13805",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "39194",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "9130",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "6676",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "20106",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "20266",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "20472",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "15126",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "20483",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "49528",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "9846",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "14043",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "2621",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "1979",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "3750",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "6667",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "5532",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "47961",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "46668",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "41832",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "445",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "42170",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "22081",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "16592",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "20229",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "37421",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "25536",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "9672",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "14352",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "45016",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "12561",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "7051",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "3936",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "35839",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "27505",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "34248",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "32279",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "17824",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "24441",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "28184",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "15956",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "8935",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "32201",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "341",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "33550",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "12262",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "26605",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "40335",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "17467",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "26466",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "43752",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "22550",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "11435",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "42164",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "7539",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "18646",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "39046",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "20645",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "2937",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "4379",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "47875",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "18832",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "9658",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "38317",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "4011",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "7327",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "25704",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "3490",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "31160",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "23863",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "10245",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "45702",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "25622",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "11721",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "18750",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "16642",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "5399",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "12777",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "35365",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "5186",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "10400",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "30926",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "17577",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "2852",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "17588",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "29709",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "46621",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "6406",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "28873",
+        "is_permitted": true
+    },
+    {
+        "msg_id": "35057",
+        "is_permitted": false
+    },
+    {
+        "msg_id": "64",
+        "is_permitted": true
+    }
+]

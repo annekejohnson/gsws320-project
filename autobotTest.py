@@ -7,6 +7,7 @@ import csv
 
 from dotenv import load_dotenv, set_key
 
+# set up env, filters, etc.
 load_dotenv(override=True)
 
 ACCESS_TOKEN = os.getenv("TWITCH_ACCESS_TOKEN")
@@ -31,7 +32,7 @@ FILTERS = {
 
 RESULTS_DIR = "results"
 
-# Shared across every gender filter
+# shared across every gender filter
 RATE_LIMIT_FILE = "rate_limit_state.json"
 
 os.makedirs(RESULTS_DIR, exist_ok=True)
@@ -55,6 +56,7 @@ HEADERS = {
     "Content-Type": "application/json"
 }
 
+# access tokens
 def save_tokens(access_token, refresh_token):
 
     set_key(ENV_FILE, "TWITCH_ACCESS_TOKEN", access_token)
@@ -249,7 +251,7 @@ def send_batch(batch):
     )
 
 
-# makes sure the current messages being loaded are the correct type
+# makes sure the current messages being loaded are the correct type, along with loading them into the main func
 
 def load_messages(filename, filter_column):
 
@@ -301,7 +303,8 @@ def process_filter(filter_name, filter_column):
     print(f"PROCESSING FILTER: {filter_name.upper()}")
     print("=" * 50)
 
-    # generate separate filenames
+    # each filter gets its own json for its progress and results
+    # which makes it easy to analyze specific filters
     progress_file = os.path.join(
         RESULTS_DIR,
         f"{filter_name}_progress.json"
@@ -360,15 +363,15 @@ def process_filter(filter_name, filter_column):
                     "Ratelimit-Reset"
                 )
 
-                # standard Twitch API rate limit
+                # standard twitch api rate limit
                 if remaining == "0" and reset:
-
+                    # get time until reset from twitch, add a little to it to be safe
                     wait_time = max(
                         1,
                         float(reset) - time.time() + 2
                     )
 
-                # special AutoMod message-check limit
+                # automod 50 messages per hour limit
                 else:
 
                     wait_time = 60 * 60 + 5
@@ -387,7 +390,7 @@ def process_filter(filter_name, filter_column):
 
                 break
 
-            # other API errors
+            # other errors
             print("API error:", response.status_code)
             print(response.text)
 

@@ -26,10 +26,10 @@ def setup():
         "target_gender_other"
     ]]
 
-    # Keep only messages with a hate speech score above 0.5
+    # keep only messages with a hate speech score above 0.5
     mincolumns = mincolumns[mincolumns["hate_speech_score"] > 0.5]
 
-    # Remove duplicate messages
+    # remove duplicate messages
     mincolumns = mincolumns.drop_duplicates(subset=["text"])
     #mincolumns = mincolumns.sample(frac=1/3, random_state=42)
     mincolumns.to_csv("output.csv", index=False)

@@ -2,6 +2,7 @@ import os
 import webbrowser
 from urllib.parse import urlencode
 from dotenv import load_dotenv
+import requests
 
 load_dotenv()
 
@@ -26,9 +27,6 @@ print("Open this URL to authorize your application:")
 print(auth_url)
 
 webbrowser.open(auth_url)
-
-
-import requests
 
 CLIENT_SECRET = os.getenv("TWITCH_CLIENT_SECRET")
 

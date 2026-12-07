@@ -9,7 +9,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 def prepare_data():
 
     
-    # 1. Load dataset
+    # load dataset
     dataset = datasets.load_dataset(
         "ucberkeley-dlab/measuring-hate-speech"
     )
@@ -36,6 +36,8 @@ def prepare_data():
 
     X = df["text"]
     y = df["label"]
+
+    # split data in the same way every time
     X_train, X_temp, y_train, y_temp = train_test_split(
         X,
         y,

@@ -1,19 +1,19 @@
-
+# outdated file 
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import classification_report, confusion_matrix, accuracy_score
 import neuralNetwork.data as data
 
 X_train, X_val, X_test, y_train, y_val, y_test = data.prepare_data()
-# Create the classifier
+# create the classifier
 model = LogisticRegression(max_iter=1000)
 
-# Train using the TF-IDF training data
+# train using the TF-IDF training data
 model.fit(X_train, y_train)
 
-# Predict validation labels
+# predict validation labels
 predictions = model.predict(X_val)
 
-# Evaluate
+# evaluate
 print("Validation accuracy:", accuracy_score(y_val, predictions))
 
 print(classification_report(

@@ -10,7 +10,7 @@ OUTPUT_DIR = os.path.join(RESULTS_DIR, "matched_csv")
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-
+# load csv
 def load_original_messages(filename):
 
     messages = {}
@@ -27,6 +27,7 @@ def load_original_messages(filename):
 
     return messages
 
+# match results to csv for easy comparing of text
 def match_results(results_file, original_messages):
 
     with open(results_file, "r", encoding="utf-8") as file:
@@ -44,16 +45,17 @@ def match_results(results_file, original_messages):
             missing += 1
             continue
 
-        # Retrieve original CSV information
+        # retrieve original
         original = original_messages[msg_id].copy()
 
-        # Add Twitch AutoMod result
+        # add result
         original["automod_is_permitted"] = result["is_permitted"]
 
         matched_messages.append(original)
 
     return matched_messages, missing
 
+# percent permitted
 def calculate_allowed_percentage(messages):
 
     if not messages:
@@ -95,7 +97,7 @@ def main():
 
     print(f"Loaded {len(original_messages)} original messages.")
 
-    # Find every results JSON
+    # find every results file
     results_files = glob.glob(
         os.path.join(RESULTS_DIR, "*_results.json")
     )

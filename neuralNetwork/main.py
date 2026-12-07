@@ -5,6 +5,7 @@ from data import prepare_data
 from model import OffensiveClassifier
 from sklearn.metrics import classification_report, confusion_matrix
 
+# set up
 X_train, X_val, X_test, y_train, y_val, y_test = prepare_data()
 
 X_train = torch.tensor(X_train.toarray(), dtype=torch.float32)
@@ -39,6 +40,7 @@ epochs_without_improvement = 0
 epochs = 10
 batch_size = 32
 
+# training
 for epoch in range(epochs):
 
     model.train()
@@ -72,7 +74,7 @@ for epoch in range(epochs):
             val_output,
             y_val.unsqueeze(1)
         )
-
+    # if youre losing less than before, keep going
     if val_loss.item() < best_val_loss:
 
         best_val_loss = val_loss.item()
@@ -88,7 +90,7 @@ for epoch in range(epochs):
         f"Training Loss: {average_loss:.4f}, "
         f"Validation Loss: {val_loss.item():.4f}"
     )
-
+    # if multiple in a row dont improve, stop
     if epochs_without_improvement >= patience:
         print("Early stopping triggered!")
         break
@@ -97,6 +99,7 @@ model.load_state_dict(
     torch.load("best_model.pth", weights_only=True)
 )
 
+# validate
 model.eval()
 
 with torch.no_grad():
